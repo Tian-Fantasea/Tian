@@ -8,9 +8,17 @@ name: "Sync triton-ascend Issues to Google Sheets"
 
 on:
   schedule:
-    - cron: '0 2 * * *'   # 10:00 AM Beijing
-    - cron: '0 7 * * *'   # 15:00 Beijing
+    # - cron: '0 2 * * *'   # 10:00 AM Beijing
+    # - cron: '0 7 * * *'   # 15:00 Beijing
+    # - cron: '0 12 * * *'  # 20:00 Beijing
+    - cron: '0 0 * * *'   # 08:00 Beijing
+    - cron: '0 2 * * *'   # 10:00 Beijing
+    - cron: '0 4 * * *'   # 12:00 Beijing
+    - cron: '0 6 * * *'   # 14:00 Beijing
+    - cron: '0 8 * * *'   # 16:00 Beijing
+    - cron: '0 10 * * *'  # 18:00 Beijing
     - cron: '0 12 * * *'  # 20:00 Beijing
+
   workflow_dispatch:
 
 permissions:
